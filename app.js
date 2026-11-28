@@ -740,7 +740,7 @@ ${ps.slice(0, 25).map((p) => `- ${p.name}${p.digital ? " (digital)" : ""}: ${p.u
 
   window.APP = {
     id: "siq", name: "SellerIQ – Profit Intelligence for Etsy Sellers", tagline: "Stop guessing. Start knowing your Etsy profits.", logo: "🧮",
-    gumroad: { productId: "", buyUrl: "https://eksochanalytics.gumroad.com/l/selleriq" },
+    gumroad: { productId: "dpwMmGSBcJoxI7TUe68fDA==", buyUrl: "https://eksochanalytics.gumroad.com/l/selleriq" },
     proPitch: "Plans start at A$12 a month. Starter: unlimited order history and monthly reports. Professional: unlimited products, the AI Business Advisor, sales forecasts and actual fees from your Etsy statements. Business: up to 5 shops.",
     tiers: TIERS, graceDays: 10, upgradeWall: (f) => upgradeWall(f, /shop/i.test(f) ? "Business" : "Professional"), multiStore: true, storeLimit: () => planTier() === "business" ? 5 : 1, aiAllowed: proTier, planTable,
     free: { library: 10 },
