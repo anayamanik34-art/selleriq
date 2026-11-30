@@ -279,7 +279,7 @@
   const NOTAFF = `<p class="muted small">SellerIQ is made by Eksoch Analytics and is not affiliated with or endorsed by Etsy, Inc. Fee figures are estimates unless they come from your imported Etsy statements.</p>`;
   function noData(main) {
     main.innerHTML = `<div class="card pro-wall"><h2>🧾 Upload your Etsy orders to see your real profit</h2>
-      <p>In Etsy go to <b>Shop Manager → Settings → Options → Download Data</b>, choose <b>Orders</b>, type <b>Order Items</b>, pick a date range and download the CSV. Then upload it here. Nothing leaves your device.</p>
+      <p>In Etsy go to <b>Shop Manager → Settings → Options → Download Data</b>, choose <b>Orders</b>, type <b>Order Items</b>, pick a date range and download the CSV. Then upload it here. Your data stays here. AI sends your prompt and a relevant sales summary to Anthropic; Pro activation contacts Gumroad.</p>
       <div class="actions"><button class="btn primary" data-imp>Upload Etsy orders</button><a class="btn" href="#/calculator">Try the price calculator</a><a class="btn" href="?demo=1">Explore the demo shop</a></div></div>${NOTAFF}`;
     $("[data-imp]", main).onclick = importOrders;
   }
