@@ -9,18 +9,17 @@ Etsy sellers often don't know their real profit: fees, shipping and discounts hi
 ## Features
 
 - 📊 **Profit dashboard** built from your Etsy order export
-- - 📦 **Product-level profitability**: see which items really make money
-  - - 📣 **Advertising** and 📈 **forecast** views
-    - - 🧮 **Price calculator** to test prices before you list
-      - - 🛍️ **Demo shop** to explore without uploading anything
-        - - 🔒 **Private by design**: no account, no server
-          - - 📱 **Installable web app (PWA)** that works offline
-           
-            - ## Built with
-           
-            - JavaScript, HTML and CSS · service worker for offline use · hosted on GitHub Pages
-           
-            - ---
+- 📦 **Product-level profitability**: see which items really make money
+- 📣 **Advertising** and 📈 **forecast** views
+- 🧮 **Price calculator** to test prices before you list
+- 🛍️ **Demo shop** to explore without uploading anything
+- 🔒 **Private by design**: no account, no server
+- 📱 **Installable web app (PWA)** that works offline
 
-            Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with or endorsed by Etsy, Inc.
-            
+## Built with
+
+JavaScript, HTML and CSS · service worker for offline use · hosted on GitHub Pages
+
+---
+
+Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with or endorsed by Etsy, Inc.
