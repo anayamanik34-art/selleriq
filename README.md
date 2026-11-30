@@ -2,7 +2,7 @@
 
 **🔗 Live app: [selleriq.eksochanalytics.com](https://selleriq.eksochanalytics.com)**
 
-Etsy sellers often don't know their real profit: fees, shipping and discounts hide in the order exports. Upload your Etsy orders CSV and SellerIQ shows what you actually made. All processing happens in your browser, so nothing leaves your device.
+Etsy sellers often don't know their real profit: fees, shipping and discounts hide in the order exports. Upload your Etsy orders CSV and SellerIQ shows what you actually made. Order analysis runs in your browser. Optional AI sends your prompt and a relevant sales summary directly to Anthropic using your own API key; Pro activation contacts Gumroad. See the privacy page for details.
 
 ![SellerIQ dashboard](media/1-dashboard.png)
 
@@ -13,7 +13,7 @@ Etsy sellers often don't know their real profit: fees, shipping and discounts hi
 - 📣 **Advertising** and 📈 **forecast** views
 - 🧮 **Price calculator** to test prices before you list
 - 🛍️ **Demo shop** to explore without uploading anything
-- 🔒 **Private by design**: no account, no server
+- 🔒 **No SellerIQ server or account:** records stay in browser storage; optional AI and Pro activation contact Anthropic and Gumroad.
 - 📱 **Installable web app (PWA)** that works offline
 
 ## Built with
