@@ -23,3 +23,13 @@ JavaScript, HTML and CSS · service worker for offline use · hosted on GitHub P
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with or endorsed by Etsy, Inc.
+
+## Screenshots
+
+- [Profit dashboard](media/1-dashboard.png)
+- [Product analysis](media/2-products.png)
+- [Advertising analysis](media/3-advertising.png)
+
+## Business value
+
+Turning order exports into product-level profit and advertising views can help sellers evaluate prices and product mix with more context than revenue alone. Results depend on the completeness of the seller's export and cost assumptions.
