@@ -33,3 +33,7 @@ Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-f
 ## Business value
 
 Turning order exports into product-level profit and advertising views can help sellers evaluate prices and product mix with more context than revenue alone. Results depend on the completeness of the seller's export and cost assumptions.
+
+## Use the app
+
+Open the live app above and start with the demo shop. To analyze your own store, export orders from Etsy and upload the CSV in the app; install the PWA from a supported browser if desired.
