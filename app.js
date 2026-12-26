@@ -364,6 +364,12 @@
     const f = $("[data-f]", main);
     const draw = () => {
       const v = Object.fromEntries(new FormData(f)); v.offsite = f.elements.offsite.checked;
+      const nonnegative = ["price", "ship", "materials", "packaging", "labourMins", "rate", "postage", "adsPct", "margin"];
+      const invalid = nonnegative.some((k) => typeof v[k] !== "string" || v[k].trim() === "" || !Number.isFinite(Number(v[k])) || Number(v[k]) < 0) || Number(v.margin) > 100;
+      if (invalid) {
+        $("[data-out]", main).innerHTML = '<div class="msg error" role="alert">Enter non-negative numbers for the price, shipping, costs, time and ad spend, and a target margin from 0 to 100%. Results will update once the inputs are valid.</div>';
+        return;
+      }
       const cost = num(v.materials) + num(v.packaging) + num(v.labourMins) / 60 * num(v.rate), adsPct = num(v.adsPct) / 100;
       const b = saleBreakdown({ price: num(v.price), ship: num(v.ship), cost, postage: num(v.postage), adsPct, offsite: v.offsite });
       const rec = priceForMargin({ ship: num(v.ship), cost, postage: num(v.postage), adsPct, offsite: v.offsite, margin: num(v.margin) / 100 });
