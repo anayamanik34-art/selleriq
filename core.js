@@ -281,7 +281,12 @@ async function verifyLicense(key) {
   const p = d.purchase || {};
   if (p.refunded || p.chargebacked || p.disputed) throw new AppError("This purchase was refunded, so Pro is off.");
   // Memberships: access ends when the subscription has ended or its payment failed (a cancelled one runs to the end of the paid period).
-  if (p.subscription_ended_at || p.subscription_failed_at) throw new AppError("Your subscription has ended or its last payment failed. Renew it on Gumroad to keep your plan.");
+  const ended = [p.subscription_ended_at, p.subscription_cancelled_at, p.subscription_failed_at].some(value => {
+    if (!value) return false;
+    const at = Date.parse(value);
+    return !Number.isFinite(at) || at <= Date.now();
+  });
+  if (ended) throw new AppError("Your subscription has ended. Renew it on Gumroad to keep your plan.");
   return { email: p.email || "", tier: tierFrom(p.variants) };
 }
 async function activateLicense(key) {
